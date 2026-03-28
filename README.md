@@ -1,6 +1,6 @@
 # Arlo Video Downloader Bookmarklet
 
-A JavaScript bookmarklet for quickly downloading video clips from the Arlo web admin panel. This tool extracts the video timestamp from the page, generates a properly formatted filename, and downloads the video directly to your computer.
+A JavaScript bookmarklet that streamlines downloading video clips from the Arlo web admin panel. With a single click, it extracts the video timestamp, generates a properly formatted filename, and downloads the video directly to your computer - much more convenient than navigating through the Arlo Web UI.
 
 ## Features
 
